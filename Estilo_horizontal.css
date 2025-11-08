@@ -1,0 +1,43 @@
+/*Este codigo afecta al "id" menuhorizontal
+-margin para el margen de los bordes externos
+-padding para el margen de los bordes internos
+-list-style-type: para el estilo de la lista */
+
+#menuhorizontal{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+/* Este codigo afecta a menuhorizontal y "a"
+-width: para el tamaño de la letra
+-text-decoration: para la decoracion de la letra
+-text-aling: para la alineacion de la letra
+-color: para color de la letra
+-background-color: para el color de fondo 
+-padding: para los bordes internos  
+-border-right: para el borde derecho
+-display: para la forma de interaccion */
+
+#menuhorizontal{
+    width: 100px;
+    text-decoration: none;
+    text-align: center;
+    color: #ff0000;
+    background-color: #f7f8e8;
+    padding: 3px 5px;
+    border-right: 1px solid blue;
+    display: block;
+}
+
+/*Este codigo afecta a menuhorizontal y "li"
+-float: es para la alineacion de la lista */
+#menuhorizontal li{
+    float: left;
+}
+
+/*El siguiente codigo afecta a "a" y "hover"
+-background-color: agrega el color de fondo*/
+#menuhorizontal a:hover {
+    background-color: #336699;
+}

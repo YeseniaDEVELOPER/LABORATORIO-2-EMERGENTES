@@ -1,0 +1,53 @@
+/*En css, para realizar un comentario es "/*" */
+/*El codigo #menu, funciona en css, como el identificador 
+para todo el codigo que tenga menu*/
+
+/*Este codigo pone el estilo de tipo de letra "Arial" */
+#menu{  
+font-family:Arial;
+}
+
+/*El codigo pone a todo lo que es menu y todos los parrafos
+y les da el estilo del margen 0 a sus alrrededores 
+y el padding 0 es el margen que tiene de parrafo a 
+parrafo con sus contornos */
+
+#menu p {
+    margin:0px;
+    padding:0px;
+}
+
+/*El siguiente codigo afecta al menu y "a" los estilos
+-display agrega el estilo de la forma de la figura
+-padding agrega el estilo de los margenes internos
+-width agrega el tamaño del bloque
+-background-color agrega el estilo de color de fondo
+-border-botton agrega el grosor del margen del bloque
+-text-aling agrega el estilo de alineacion del texto*/
+
+#menu a{
+    display: block;
+    padding: 3px;
+    width: 160px;
+    background-color: #f7f8e8;
+    border-bottom: 1px solid #eeeeee;
+    text-align: center;
+}
+
+/*En el siguiente codigo afecta al menu y "a" y asi tambien al link y "visited"
+-color agrega el color al texto y le cambia de color al hacer clic
+-text-decoration agrega el color y el decorado al texto*/
+
+#menu a:link, #menu a:visited{
+color: #ff0000;
+text-decoration: none;
+}
+
+/*El siguiente codigo afecta al menu y "a" y "hover" 
+-background-color agrega el color de fonfo
+-color agrega color a la letra*/
+
+#menu a:hover{
+    background-color: #336699;
+    color: #ffffff;
+}
